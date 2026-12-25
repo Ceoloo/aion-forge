@@ -11,6 +11,7 @@
     "test": "node --test test/*.test.mjs",
     "check": "for f in src/*.mjs src/engines/*.mjs test/*.test.mjs; do node --check \"$f\" || exit 1; done && npm test",
     "status": "node src/cli.mjs status",
-    "factory:fixture": "node src/factory-demo.mjs"
+    "factory:fixture": "node src/factory-demo.mjs",
+    "factory:workorder": "node src/factory-workorder-demo.mjs"
   }
 }

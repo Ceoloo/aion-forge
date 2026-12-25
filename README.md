@@ -51,3 +51,19 @@ explicit private SQLite journal to verify restart/idempotency and fail-closed
 reconciliation. CI evidence in the package is a **local synthetic CI rehearsal**,
 not GitHub CI or human approval. See docs/factory-fixture.md for the contract,
 provider seam and gates.
+
+## Proposed WorkOrder intake + synthetic pilot measurements
+
+A normalized synthetic issue snapshot produces a versioned **proposed**
+WorkOrder with immutable snapshot/profile digests, scoped base SHA and path,
+R3-review intent, zero synthetic provider costs, deny-egress intent and
+approval still not requested. It cannot dispatch. Real issue data, source
+credentials, caller-supplied approvals or identity, and scope drift rejected.
+An explicitly opted-in local pilot reuses the original fixture workflow and
+measures elapsed time, role calls, repairs and mock approval counts; it never
+claims actual human intervention or production admission.
+
+    AION_ENVIRONMENT=local AION_FACTORY_FIXTURE_ENABLED=true npm run factory:workorder
+
+See docs/workorder-intake.md. No Linear provider, new canonical state, live
+execution, production rollout or authorization added.
