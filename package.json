@@ -5,11 +5,12 @@
   "license": "UNLICENSED",
   "type": "module",
   "engines": {
-    "node": ">=22"
+    "node": ">=22.13"
   },
   "scripts": {
     "test": "node --test test/*.test.mjs",
-    "check": "node --check src/*.mjs && node --check src/engines/*.mjs && node --check test/*.test.mjs && npm test",
-    "status": "node src/cli.mjs status"
+    "check": "for f in src/*.mjs src/engines/*.mjs test/*.test.mjs; do node --check \"$f\" || exit 1; done && npm test",
+    "status": "node src/cli.mjs status",
+    "factory:fixture": "node src/factory-demo.mjs"
   }
 }
