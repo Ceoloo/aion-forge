@@ -5,3 +5,6 @@ export { createSentinelIdentityAdapter } from './sentinel-identity.mjs';
 export { createDurableAuditAdapter } from './audit.mjs';
 export { LAUNCH_CAPABILITY, ALLOWED_TEMPLATES } from './contracts.mjs';
 export { ForgeError } from './errors.mjs';
+export { FIXTURE, makeFixtureIssue, makeAgentTask, externalRefFor } from './factory-contracts.mjs';
+export { FixtureJournal } from './factory-journal.mjs';
+export { createFixtureFactory, defaultFixtureRoles, makeLocalFixtureAdapter } from './factory-workflow.mjs';

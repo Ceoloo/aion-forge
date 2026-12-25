@@ -28,3 +28,26 @@ Forge product must not directly query Data or expose a Herdr terminal socket. A 
 Read docs/v0.2-trust-boundary.md, docs/security-gates.md, docs/architecture.md, and docs/repository-audit.md.
 
 Herdr-core upstream is Apache-2.0. No Herdr code or binaries are bundled here. Existing GE-001 and AIO-111 production gates are unchanged.
+
+## Issue-to-PR synthetic precursor (review-only)
+
+The provider-neutral factory fixture is a separate local domain flow. It validates a
+synthetic issue and immutable scope, uses explicit interchangeable planner,
+implementer and reviewer fixture adapters, makes a deterministic change in a
+disposable Git repository, tests and reviews the exact head, and emits a
+proposal-only evidence package. No provider SDK, model, Herdr process, real
+repository write, GitHub PR, production authorization, or actual deployment is
+enabled. Real orchestration and authorization remain in AION Core/Runtime.
+
+Node 22.13+ with built-in SQLite is required. From a controlled Linux
+development environment (no external dependency install needed):
+
+    npm run check
+    AION_ENVIRONMENT=local AION_FACTORY_FIXTURE_ENABLED=true npm run factory:fixture
+    npm run status
+
+The demo uses a fresh temporary fixture and removes it; integration tests use an
+explicit private SQLite journal to verify restart/idempotency and fail-closed
+reconciliation. CI evidence in the package is a **local synthetic CI rehearsal**,
+not GitHub CI or human approval. See docs/factory-fixture.md for the contract,
+provider seam and gates.
