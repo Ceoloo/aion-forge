@@ -8,3 +8,4 @@ export { ForgeError } from './errors.mjs';
 export { FIXTURE, makeFixtureIssue, makeAgentTask, externalRefFor } from './factory-contracts.mjs';
 export { FixtureJournal } from './factory-journal.mjs';
 export { createFixtureFactory, defaultFixtureRoles, makeLocalFixtureAdapter } from './factory-workflow.mjs';
+export { defaultWorkOrderProfile, makeFixtureIssueSnapshot, proposeWorkOrder, validateWorkOrder, runWorkOrderPilot } from './factory-workorder.mjs';
